@@ -1,17 +1,48 @@
-# uts
+# UTSMobile_5A_0053
 
-A new Flutter project.
+Aplikasi mobile Flutter **Warung Mang Ujang** untuk menampilkan daftar menu makanan/minuman, keranjang pesanan, dan halaman status pembayaran.
 
-## Getting Started
+## Daftar Layar
 
-This project is a starting point for a Flutter application.
+1. **Halaman Utama (`lib/screens/home_screen.dart`)**
+   Menampilkan top bar, banner **Warung Mang Ujang** dengan tombol *Order Now*, serta daftar menu pada bagian **Available Menu**.
+2. **Keranjang Kosong (`lib/screens/empty_cart_screen.dart`)**
+   Menampilkan status saat keranjang pesanan belum memiliki item (*"Keranjang masih kosong"*).
+3. **Keranjang Pesanan (`lib/screens/cart_screen.dart`)**
+   Menampilkan daftar item pesanan (Bakso Urat, Soto Betawi, Es Kelapa Muda), ringkasan total bayar, dan tombol menuju pembayaran.
+4. **Pembayaran Berhasil (`lib/screens/payment_success_screen.dart`)**
+   Menampilkan konfirmasi **Pembayaran Berhasil**, total pembayaran, serta tombol kembali ke beranda atau melihat ringkasan order.
 
-A few resources to get you started if this is your first Flutter project:
+## Struktur Proyek
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+```text
+lib/
+├── main.dart
+├── screens/
+│   ├── home_screen.dart
+│   ├── empty_cart_screen.dart
+│   ├── cart_screen.dart
+│   └── payment_success_screen.dart
+├── theme/
+│   └── app_colors.dart
+└── widgets/
+    ├── app_images.dart
+    └── pesanan_shell.dart
+```
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Cara Menjalankan
+
+```bash
+flutter pub get
+flutter run
+```
+
+Untuk memeriksa kode dengan Flutter analyzer:
+
+```bash
+flutter analyze
+```
+
+## Repositori
+
+- GitHub: https://github.com/andifry7/UTSMobile_5A_0053
